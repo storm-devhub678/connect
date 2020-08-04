@@ -9,13 +9,11 @@
     "skipLibCheck": true,
     "baseUrl": "./src",
     "allowSyntheticDefaultImports": true,
-    "lib": [
-      "es2017",
-      "dom"
-    ],
-    "sourceMap": true
+    "lib": ["es2017", "dom"],
+    "sourceMap": true,
+    "paths": {
+      "@blockstack/rpc-client": ["../../rpc-client/src"]
+    }
   },
-  "include": [
-    "./src/**/*"
-  ]
+  "include": ["./src/**/*"]
 }
